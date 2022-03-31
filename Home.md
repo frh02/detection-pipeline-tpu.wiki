@@ -30,4 +30,22 @@ We used an open source API [Roboflow](https://roboflow.com/) for custom image la
 
 Once we have the labelled dataset with proper annotations we can go to the next step of model training. There are different versions of the EfficientDet Lite model based on the model latency and model size, for more information about the model please visit this [link](https://coral.ai/models/object-detection/). In this project we have several pretrained models for face detection for Coral Edge Tpu. 
 
-The model trainig script can be found here [train.py](src/train.py)
+The model trainig script can be found here [train.py](src/train.py). For training the user can change the epochs for which model has to be trained and also the batch_size according to the user needs in the main() of `train.py`. 
+The trained model will be exported as `.tflite` file which needs to compiled  to run on coral TPU. The conversion code can be found [here](https://coral.ai/docs/edgetpu/retrain-detection/#run-the-model). 
+
+### Testing the model for various tasks:
+
+Once we have the trained model for object detection task we can carry out various examples. Few examples are given [here]() with instructions to run each example.
+
+(1).For face detection in images
+```
+python3 image_detect.py
+```
+(2).For face detection in videos 
+```
+python3 video_detect.py
+```
+(3).For face detection in live web camera feed 
+```
+python3 webcam.py
+```
