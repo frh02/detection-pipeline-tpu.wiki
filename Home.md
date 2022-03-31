@@ -35,7 +35,7 @@ The trained model will be exported as `.tflite` file which needs to compiled  to
 
 ### Testing the model for various tasks:
 
-Once we have the trained model for object detection task we can carry out various examples. Few examples are given [here]() with instructions to run each example.
+Once we have the trained model for object detection task we can carry out various examples. Few examples are given [here](detection-pipeline-tpu/examples/) with instructions to run each example.
 
 (1).For face detection in images
 ```
